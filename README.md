@@ -4,9 +4,11 @@ The software used to create an LFS system is constantly being updated and enhanc
 
 In addition, the Linux From Scratch editors maintain a list of security vulnerabilities discovered after a book has been released. To read the list, please visit https://www.linuxfromscratch.org/advisories/ before proceeding with your build. You should apply the changes suggested by the advisories to the relevant sections of the book as you build the LFS system. And, if you will use the LFS system as a real desktop or server system, you should continue to consult the advisories and fix any security vulnerabilities, even when the LFS system has been completely constructed
 
+## Preliminaries
+
 I will be building LFS within a Debian 12 distribution (the version for x86 architectures will be built). Taking into account the recommendations in the book, I have outlined here some preliminary concepts that should be clearly understood before proceeding with the installation and construction of the system.
 
-## Some preliminary concepts
+## Some preliminar concepts
 
 We will begin by discussing package managers in Linux-based distributions.
 
