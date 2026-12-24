@@ -15,6 +15,7 @@ I will be building LFS within a Debian 12 distribution (the version for x86 arch
 **A brief review about package managers:**
 - https://apuntes.de/linux-certificacion-lpi/apt-vs-dpkg/
 - https://www.geeksforgeeks.org/linux-unix/understanding-package-managers-and-systemctl/
+- https://www.awh.hu/en/kb/linux/installing-a-specific-package-version-with-apt-get?srsltid=AY6E962mW0HAOahORjlkdrY3KA64hp8eMMSGcO9ybO2_ncqRHpYO8mbA
 
 We will begin by discussing package managers in Linux-based distributions.
 
