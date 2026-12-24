@@ -47,3 +47,6 @@ At the beginning of the book, the author provides some recommendations regarding
 I created the symbolic link using the command `ln -sf /bin/bash /bin/sh` (which also removed the existing symbolic link from `/bin/sh` to `dash`). Then, I realized that I had accidentally deleted `/usr/bin/bash` by creating symbolic links in a reckless, indiscriminate manner—a lesson learned! Based on what I’ve read, this means that I also deleted /bin/bash, given that, due to the way Debian is structured, /bin and /usr/bin point to the same files. And indeed... when I checked for /bin/bash, the system indicated that the file no longer existed.
 
 I had to seek help (one of the links I found was this one: https://unix.stackexchange.com/questions/399630/bash-was-overwritten-using-dash-apt-get-reinstall-install-bash-returns-an-er). It turned out that I needed to restore the symbolic link from /bin/sh to dash, verify that sh was working, and then modify the scripts /var/lib/dpkg/info/bash.prerm and /var/lib/dpkg/info/bash.postinst so that they would use /bin/sh as the interpreter. Finally, I recovered the program by running 'sudo apt install --reinstall bash'. 
+
+In the end, I recreated the link from /bin/sh to /bin/bash, and by using `readlink /bin/sh`, I was able to verify that it pointed to where it needed to.
+
