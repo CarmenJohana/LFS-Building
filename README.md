@@ -42,4 +42,8 @@ Often **hard link** and **soft link** are used as alternative terms for normal a
 - https://www.geeksforgeeks.org/linux-unix/soft-hard-links-unixlinux/
 - https://stackoverflow.com/questions/68617354/how-to-change-the-default-bin-sh-to-bin-bash-on-opening-cli-for-selected-conta
 
-Ups...I have deleted the script /usr/bin/bash.
+At the beginning of the book, the author provides some recommendations regarding the software required to build LFS. Specifically, it is mentioned that `/bin/sh` should be a symbolic or hard link to `bash`.
+
+I created the symbolic link using the command `ln -sf /bin/bash /bin/sh` (which also removed the existing symbolic link from `/bin/sh` to `dash`).
+
+Then, I realized that I had accidentally deleted `/usr/bin/bash` by creating symbolic links in a reckless, indiscriminate manner—a lesson learned! Based on what I’ve read, if `/bin/bash` still exists, this shouldn't be too serious. It will likely just be a matter of recompiling, as the scripts in `/usr/bin` are generated from the executables located in `/bin`.
