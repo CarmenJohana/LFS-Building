@@ -12,6 +12,10 @@ I will be building LFS within a Debian 12 distribution (the version for x86 arch
 
 ## Packages
 
+**A brief review about package managers:**
+- https://apuntes.de/linux-certificacion-lpi/apt-vs-dpkg/
+- https://www.geeksforgeeks.org/linux-unix/understanding-package-managers-and-systemctl/
+
 We will begin by discussing package managers in Linux-based distributions.
 
 Package managers are tools used to handle the installation (and configuration) of software. In Debian, packages come in the `.deb` format. Developers may designate certain packages to be placed in separate sections—distinct from the "main" distribution—due to restrictive licensing or legal issues. These sections include:
@@ -26,6 +30,7 @@ Packages in this category are subject to onerous license conditions that restric
 This section is reserved for device firmware. Although packages in this area are subject to essentially the same underlying license restrictions as those in the "non-free" section, a special exception has been made for them: despite not meeting the Debian Free Software Guidelines (DFSG), packages in the "non-free-firmware" section are permitted to be included in official installation images.
 
 It should be noted that the same packages may appear across different distributions, but with different version numbers.
+
 
 ## Symbolic links
 
@@ -53,3 +58,4 @@ In the end, I recreated the link from /bin/sh to /bin/bash, and by using `readli
 ## Recommended links
 
 - http://catb.org/~esr/faqs/smart-questions.html
+
