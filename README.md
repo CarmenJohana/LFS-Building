@@ -50,3 +50,6 @@ I had to seek help (one of the links I found was this one: https://unix.stackexc
 
 In the end, I recreated the link from /bin/sh to /bin/bash, and by using `readlink /bin/sh`, I was able to verify that it pointed to where it needed to.
 
+## Recommended links
+
+- http://catb.org/~esr/faqs/smart-questions.html
