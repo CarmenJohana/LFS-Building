@@ -10,6 +10,8 @@ I will be building LFS within a Debian 12 distribution (the version for x86 arch
 
 ## Some preliminar concepts
 
+## Packages
+
 We will begin by discussing package managers in Linux-based distributions.
 
 Package managers are tools used to handle the installation (and configuration) of software. In Debian, packages come in the `.deb` format. Developers may designate certain packages to be placed in separate sections—distinct from the "main" distribution—due to restrictive licensing or legal issues. These sections include:
@@ -24,3 +26,9 @@ Packages in this category are subject to onerous license conditions that restric
 This section is reserved for device firmware. Although packages in this area are subject to essentially the same underlying license restrictions as those in the "non-free" section, a special exception has been made for them: despite not meeting the Debian Free Software Guidelines (DFSG), packages in the "non-free-firmware" section are permitted to be included in official installation images.
 
 It should be noted that the same packages may appear across different distributions, but with different version numbers.
+
+## Symbolic links
+
+Whereas a normal link is a filename-plus-pointer entry in a directory list, a symbolic link is a specially marked file containing the name of another file. In other words, a symbolic link has a filename-plus-pointer entry in a directory, and the file referred to by the pointer contains a string that names another file. This latter file is often called the **target** of the symbolic link, and it is common to say that the symbolic link "points" or "refers" to the target file. When a pathname is specified in a system call, in most circumstances, the kernel automatically **dereferences** (or synnonymously, follows) each symbolic link in the pathname, replacing it with the filename to which it points. This process may happen recursively if the target of a symbolic link is itself a symbolic link. (The kernel imposes limits on the number of dereferences to handle the possibility of circular chains of symbolic links.) If a symbolic link refers to a file that doesn’t exist, it is said to be a **dangling link**.
+
+Often **hard link** and **soft link** are used as alternative terms for normal and symbolic links. The reasons for having two different types of links are explained in Chapter 18 of the book The Linux Programming Interface.
