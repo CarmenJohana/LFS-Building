@@ -40,5 +40,6 @@ Often **hard link** and **soft link** are used as alternative terms for normal a
 
 - https://askubuntu.com/questions/801770/how-to-find-the-symlink-of-a-program
 - https://www.geeksforgeeks.org/linux-unix/soft-hard-links-unixlinux/
-- 
-This
+- https://stackoverflow.com/questions/68617354/how-to-change-the-default-bin-sh-to-bin-bash-on-opening-cli-for-selected-conta
+
+Ups...I have deleted the script /usr/bin/bash.
