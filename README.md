@@ -10,6 +10,11 @@ I will be building LFS within a Debian 12 distribution (the version for x86 arch
 
 ## Some preliminar concepts
 
+## Processes, systemd and jorunalctl
+
+- https://documentation.suse.com/es-es/sle-micro/6.0/html/Micro-systemd-basics/index.html
+
+
 ## Packages
 
 **A brief review about package managers:**
