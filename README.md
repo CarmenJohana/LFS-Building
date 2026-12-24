@@ -32,3 +32,13 @@ It should be noted that the same packages may appear across different distributi
 Whereas a normal link is a filename-plus-pointer entry in a directory list, a symbolic link is a specially marked file containing the name of another file. In other words, a symbolic link has a filename-plus-pointer entry in a directory, and the file referred to by the pointer contains a string that names another file. This latter file is often called the **target** of the symbolic link, and it is common to say that the symbolic link "points" or "refers" to the target file. When a pathname is specified in a system call, in most circumstances, the kernel automatically **dereferences** (or synnonymously, follows) each symbolic link in the pathname, replacing it with the filename to which it points. This process may happen recursively if the target of a symbolic link is itself a symbolic link. (The kernel imposes limits on the number of dereferences to handle the possibility of circular chains of symbolic links.) If a symbolic link refers to a file that doesn’t exist, it is said to be a **dangling link**.
 
 Often **hard link** and **soft link** are used as alternative terms for normal and symbolic links. The reasons for having two different types of links are explained in Chapter 18 of the book The Linux Programming Interface.
+
+
+### How to create, modify and delete symbolic links?
+
+#### References:
+
+- https://askubuntu.com/questions/801770/how-to-find-the-symlink-of-a-program
+- https://www.geeksforgeeks.org/linux-unix/soft-hard-links-unixlinux/
+- 
+This
